@@ -1,0 +1,40 @@
+
+> university-management-system@1.0.0 start
+> node index.js
+
+◇ injected env (2) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+(node:38542) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:38542) Warning: SECURITY WARNING: The SSL modes 'prefer', 'require', and 'verify-ca' are treated as aliases for 'verify-full'.
+In the next major version (pg-connection-string v3.0.0 and pg v9.0.0), these modes will adopt standard libpq semantics, which have weaker security guarantees.
+
+To prepare for this change:
+- If you want the current behavior, explicitly use 'sslmode=verify-full'
+- If you want libpq compatibility now, use 'uselibpqcompat=true&sslmode=require'
+
+See https://www.postgresql.org/docs/current/libpq-ssl.html for libpq SSL mode definitions.
+🚀 University Management API is running on http://localhost:3000
+🌐 Frontend: http://localhost:3000
+📌 Test API: http://localhost:3000/api/health
+✅ Connected to NeonDB successfully!
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: Connection terminated unexpectedly
+    at Connection.<anonymous> (/workspaces/University-Management-System/node_modules/pg/lib/client.js:193:73)
+    at Object.onceWrapper (node:events:622:28)
+    at Connection.emit (node:events:508:28)
+    at Socket.<anonymous> (/workspaces/University-Management-System/node_modules/pg/lib/connection.js:61:12)
+    at Socket.emit (node:events:520:35)
+    at TCP.<anonymous> (node:net:346:12)
+Emitted 'error' event on Client instance at:
+    at Client._handleErrorEvent (/workspaces/University-Management-System/node_modules/pg/lib/client.js:411:10)
+    at Connection.<anonymous> (/workspaces/University-Management-System/node_modules/pg/lib/client.js:211:16)
+    at Object.onceWrapper (node:events:622:28)
+    at Connection.emit (node:events:508:28)
+    at Socket.<anonymous> (/workspaces/University-Management-System/node_modules/pg/lib/connection.js:61:12)
+    at Socket.emit (node:events:520:35)
+    at TCP.<anonymous> (node:net:346:12)
+
+Node.js v24.14.0

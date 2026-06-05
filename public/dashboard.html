@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>UniManage - Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🎓 UniManage</div>
+    <div class="user-info" id="userInfo"></div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <input id="searchEntity" placeholder="Search entity..." oninput="filterEntities()" />
+      <ul id="entityList">
+        <!-- populated by script -->
+      </ul>
+    </aside>
+
+    <main class="main">
+      <div class="toolbar">
+        <button id="btnLogout" onclick="logout()">Logout</button>
+      </div>
+
+      <section id="entityPanel">
+        <h2 id="entityTitle">Select an entity</h2>
+        <div id="entityActions"></div>
+        <div id="entityContent"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
